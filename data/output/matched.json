@@ -1,0 +1,24 @@
+[
+  {
+    "candidate": {
+      "event_title": "Oil imports from Russia hit 38-month low",
+      "topic": "Economy / Energy Security / International Relations",
+      "country": "India",
+      "summary": "Russia’s share in India’s crude imports fell to 24.9% in December 2025, the lowest in three years, amid diversification of energy sources and U.S. pressure linked to tariff concessions.",
+      "sources": []
+    },
+    "ground_truth": {
+      "event_title": "India's oil imports from Russia hit 38-month low",
+      "topic": "Energy / Trade",
+      "country": "India, Russia",
+      "summary": "India's oil imports from Russia have reached a 38-month low.",
+      "sources": []
+    },
+    "match_meta": {
+      "normalized_candidate_title": "oil imports from russia hit 38 month low",
+      "normalized_gt_title": "india s oil imports from russia hit 38 month low",
+      "overlap_score": 0.8333,
+      "match_type": "substring"
+    }
+  }
+]

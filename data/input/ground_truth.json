@@ -1,0 +1,112 @@
+[
+  {
+    "event_title": "US releases map of India including PoK and Aksai Chin",
+    "topic": "International Relations / Cartography",
+    "country": "United States, India",
+    "summary": "The US released a map of India showing the entire PoK and Aksai Chin as part of India.",
+    "sources": [],
+    "explanation": null,
+    "pyq": null,
+    "sample_questions": []
+  },
+  {
+    "event_title": "Trump signs executive order to impose tariffs on countries trading with Iran",
+    "topic": "International Trade / US Foreign Policy",
+    "country": "United States, Iran",
+    "summary": "Trump signed an executive order to impose tariffs on countries trading with Iran.",
+    "sources": [],
+    "explanation": null,
+    "pyq": null,
+    "sample_questions": []
+  },
+  {
+    "event_title": "Islamic State claims responsibility for suicide blast at mosque in Islamabad",
+    "topic": "Terrorism",
+    "country": "Pakistan",
+    "summary": "Islamic State claimed responsibility for a deadly suicide blast at a mosque in Islamabad.",
+    "sources": [],
+    "explanation": null,
+    "pyq": null,
+    "sample_questions": []
+  },
+  {
+    "event_title": "India's oil imports from Russia hit 38-month low",
+    "topic": "Energy / Trade",
+    "country": "India, Russia",
+    "summary": "India's oil imports from Russia have reached a 38-month low.",
+    "sources": [],
+    "explanation": null,
+    "pyq": null,
+    "sample_questions": []
+  },
+  {
+    "event_title": "India-US agree on interim trade framework",
+    "topic": "International Trade",
+    "country": "India, United States",
+    "summary": "India and the US agreed on an interim trade framework.",
+    "sources": [],
+    "explanation": null,
+    "pyq": null,
+    "sample_questions": []
+  },
+  {
+    "event_title": "India successfully tests Agni-3 missile",
+    "topic": "Defence / Missile Test",
+    "country": "India",
+    "summary": "India successfully tested the Agni-3 intermediate-range ballistic missile from the integrated test range in Odisha.",
+    "sources": [],
+    "explanation": null,
+    "pyq": null,
+    "sample_questions": []
+  },
+  {
+    "event_title": "RBI doubles collateral free loans to MSMEs",
+    "topic": "Economy / MSME Policy",
+    "country": "India",
+    "summary": "RBI doubled collateral free loans to MSMEs to 20 lakh rupees.",
+    "sources": [],
+    "explanation": null,
+    "pyq": null,
+    "sample_questions": []
+  },
+  {
+    "event_title": "Banks re-ate loans",
+    "topic": "Banking",
+    "country": "India",
+    "summary": "Banks re-ate loans.",
+    "sources": [],
+    "explanation": null,
+    "pyq": null,
+    "sample_questions": []
+  },
+  {
+    "event_title": "President Draupadi Murmu inaugurates Bastar Pandum Festival",
+    "topic": "Culture / Festivals",
+    "country": "India",
+    "summary": "President Draupadi Murmu inaugurated the Bastar Pandum Festival at Jagdalpur in Chhattisgarh.",
+    "sources": [],
+    "explanation": null,
+    "pyq": null,
+    "sample_questions": []
+  },
+  {
+    "event_title": "Centre lays down eligibility criteria for deep-tech startups",
+    "topic": "Startups / Technology Policy",
+    "country": "India",
+    "summary": "The Centre laid down eligibility criteria for deep-tech startups in the country.",
+    "sources": [],
+    "explanation": null,
+    "pyq": null,
+    "sample_questions": []
+  },
+  {
+    "event_title": "BCCI announces reward for India's U-19 World Cup champions",
+    "topic": "Sports / Cricket",
+    "country": "India",
+    "summary": "BCCI announced a 7.5 crore rupees reward for India's U-19 World Cup champions.",
+    "sources": [],
+    "explanation": null,
+    "pyq": null,
+    "sample_questions": []
+  }
+]
